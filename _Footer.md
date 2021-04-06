@@ -1,1 +1,1 @@
-![](https://cdn.discordapp.com/attachments/272014127596044298/828792647627309096/a9a8fd20967011eb8f5fc3bfa305290e.map.png)
+![](https://cdn.discordapp.com/attachments/272014127596044298/828993626829881435/extrator_mind_map.png)
