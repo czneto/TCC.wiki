@@ -1,1 +1,2 @@
-![](https://cdn.discordapp.com/attachments/272014127596044298/829023595614175322/extratormindmap2.png)
+![Mapa Mental em Português.](https://cdn.discordapp.com/attachments/622581498268221470/829128061575495730/extratormindmap2.png)
+![Mind Map in English.](https://cdn.discordapp.com/attachments/541122748437626910/829127439778971698/englishmindmap.png)
